@@ -17,3 +17,8 @@ article/migrations community/migrations noticeboard/migrations user/migrations �
 migrations 폴더 내 __init__.py 파일 추가까지 하니 에러 해결!<br>
 처음에는 migrations 폴더 내 각자 테스트한 데이터베이스 내용(0001_initial.py 등)이 섞일까봐 ignore 해두었지만<br>
 .gitignore에 둔 migrations 폴더 내 __init__.py 파일 까지는 모든 팀원이 pull 받은 이후에 .gitignore 해야한다는 것을 알게되었음.<br>
+
+### 0719 - 가현
+ViewSet 사용해 맡은 파트 백엔드 부분을 구현해보았다.
+### 0720 - 가현
+ViewSet 사용해 구현한걸 APIView로 바꾸는 작업을 했다.
